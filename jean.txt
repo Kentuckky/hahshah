@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Message for You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      text-align: center;
+      max-width: 400px;
+    }
+    h1 {
+      color: #333;
+    }
+    p {
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hello, Jean, nagseself taught programming ako saur di muna 'to perfect!</h1>
+    <p>Buttttt, I, am very happy that I met you, as in even after the end of our discird era ang stay parin friendshippp natinnnn. </p>
+    <p>I'm not asking for more, cuz in a span of just a few months we already clicked the vibe, sana di ka na tumangkad HASHHAHSHA eme love you baklaaaaaaaa!</p>
+  </div>
+</body>
+</html>
